@@ -6,7 +6,7 @@ Screenshots, help and downloads for every app: [apps.elpisia.com](https://apps.e
 
 ### For iPhone and iPad
 
-| | App | Runs on | Price | Get it |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Runs on | Price | Get it |
 |:-:|---|---|---|---|
 | <a href="https://apps.elpisia.com/en/repoya"><img src="https://apps.elpisia.com/uploads/repoya-icon-randonneur.png" width="64" height="64" alt="Repoya icon"></a> | **[Repoya](https://apps.elpisia.com/en/repoya)**<br>Travellers' best spots, shared by the community. | iPhone, Apple Watch | Free | [App Store](https://apps.apple.com/us/app/repoya-compagnon-de-route/id6821571911) |
 | <a href="https://apps.elpisia.com/en/facturo"><img src="https://apps.elpisia.com/uploads/facturo-icon.png" width="64" height="64" alt="Facturo icon"></a> | **[Facturo](https://apps.elpisia.com/en/facturo)**<br>Quotes, invoices and bookkeeping for French businesses, from micro to SASU. | iPhone, iPad, Mac | Free | [App Store](https://apps.apple.com/fr/app/facturo-factures-et-compta/id6826594061)<br>[Mac App Store](https://apps.apple.com/fr/app/facturo-factures-et-compta/id6826594061?mt=12) |
@@ -15,7 +15,7 @@ Screenshots, help and downloads for every app: [apps.elpisia.com](https://apps.e
 
 ### For Mac
 
-| | App | Price | Get it |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Price | Get it |
 |:-:|---|---|---|
 | <a href="https://apps.elpisia.com/en/unformat"><img src="https://apps.elpisia.com/uploads/unformat-icon.png" width="64" height="64" alt="Unformat icon"></a> | **[Unformat](https://apps.elpisia.com/en/unformat)**<br>Your clipboard, always plain text. | Free | [Mac App Store](https://apps.apple.com/us/app/unformat/id6755254452?mt=12) |
 | <a href="https://apps.elpisia.com/en/pensebete"><img src="https://apps.elpisia.com/uploads/pensebete-icon.png" width="64" height="64" alt="Pense-bête icon"></a> | **[Pense-bête](https://apps.elpisia.com/en/pensebete)**<br>Floating notes that stay in view, below the notch or anywhere. | Free | [Mac App Store](https://apps.apple.com/us/app/pense-b%C3%AAte-notes-flottantes/id6827675585?mt=12) |
